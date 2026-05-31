@@ -2,8 +2,8 @@
 
 ### Projet de Programmation C Avancée — 2025
 
-**Auteurs :**
-Yassine Dammak
+**Auteurs :**Yassine Dammak
+
 **Langage :** C (C11), GCC
 **Architecture :** Modulaire (fichiers `.c` + `.h`), interface en mode texte
 **Persistance :** Fichiers texte (`.cfg`, `.dat`, `.csv`) et génération de fichiers factures `.txt`
